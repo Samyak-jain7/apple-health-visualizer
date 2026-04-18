@@ -1,0 +1,14 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "3000:80"
+    volumes:
+      - ./apple_health_export:/apple_health_export:ro
+      - ./data:/data_db
+    environment:
+      - DATA_DIR=/apple_health_export
+      - DB_PATH=/data_db/health.db
+    restart: unless-stopped

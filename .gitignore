@@ -1,0 +1,31 @@
+# Data
+data/
+*.db
+
+# Apple Health export (large, external)
+apple_health_export/
+
+# Node
+node_modules/
+dist/
+
+# Test results
+test-results/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# Environment
+.env
+*.env.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# Build artifacts
+*.tgz
